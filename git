@@ -1,0 +1,7 @@
+git branch feature-1
+git switch feature-1
+# work on code...
+git add .
+git commit -m "new feature added"
+git switch main
+git merge feature-1
